@@ -25,7 +25,7 @@ export default function LoginScreen() {
     <Screen>
       <View style={styles.container}>
         <Text variant="headlineLarge" style={styles.title}>Shoe Cart</Text>
-        <Text style={styles.subtitle}>Expo React Native Assessment</Text>
+        <Text style={styles.subtitle}>The only Shoe Hub!</Text>
 
         <TextInput
           label="Name"
